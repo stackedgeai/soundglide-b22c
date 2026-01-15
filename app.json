@@ -1,0 +1,174 @@
+{
+  "expo": {
+    "name": "Soundglide - Just message us",
+    "slug": "soundglide",
+    "version": "1.0.8",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "buildNumber": "2",
+      "supportsTablet": true,
+      "usesAppleSignIn": true,
+      "requireFullScreen": true,
+      "bundleIdentifier": "com.sound.glide",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "entitlements": {
+        "com.apple.developer.applesignin": [
+          "Default"
+        ]
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "associatedDomains": [
+        "applinks:app.getsoundglide.com",
+        "applinks:www.app.getsoundglide.com",
+        "applinks:app.getsoundglide.com/user",
+        "applinks:www.app.getsoundglide.com/user"
+      ],
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow Soundglide to access your camera to take pictures.",
+        "NSPhotoLibraryUsageDescription": "Allow Soundglide to access your photo library.",
+        "NSLocationWhenInUseUsageDescription": "Allow sharing your location to medics and restaurants for assistance.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Important: Please press Always Allow, so that our medics can find you!",
+        "NSLocationAlwaysUsageDescription": "Important: Please press Always Allow, so that our medics can find you!",
+        "UIBackgroundModes": [
+          "fetch",
+          "location",
+          "remote-notification"
+        ],
+        "LSApplicationQueriesSchemes": [
+          "mailto",
+          "sms",
+          "venmo"
+        ],
+        "FirebaseDynamicLinksCustomDomains": [
+          "https://app.getsoundglide.com",
+          "https://www.app.getsoundglide.com",
+          "https://app.getsoundglide.com/user",
+          "https://www.app.getsoundglide.com/user"
+        ],
+        "NSContactsUsageDescription": "Allow access to your contacts to invite your friends to Soundglide!"
+      }
+    },
+    "android": {
+      "versionCode": 14,
+      "package": "com.sound.glide",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.READ_CONTACTS",
+        "android.permission.WRITE_CONTACTS",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "blockedPermissions": [
+        "com.google.android.gms.permission.AD_ID"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "app.getsoundglide.com",
+              "pathPrefix": "/"
+            },
+            {
+              "scheme": "https",
+              "host": "www.app.getsoundglide.com",
+              "pathPrefix": "/"
+            },
+            {
+              "scheme": "https",
+              "host": "app.getsoundglide.com",
+              "pathPrefix": "/user"
+            },
+            {
+              "scheme": "https",
+              "host": "www.app.getsoundglide.com",
+              "pathPrefix": "/user"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "runtimeVersion": "1.0.0"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "58251f57-dd2e-40bc-9c2c-25310000b25c"
+      }
+    },
+    "plugins": [
+      "@react-native-google-signin/google-signin",
+      "@react-native-firebase/perf",
+      "@react-native-firebase/app",
+      "expo-apple-authentication",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Allow access to your contacts to invite your friends to Soundglide!"
+        }
+      ],
+      [
+        "@rnmapbox/maps",
+        {
+          "RNMapboxMapsImpl": "mapbox",
+          "RNMapboxMapsVersion": "11.3.0",
+          "locationWhenInUsePermission": "Allow sharing your location to medics and restaurants for assistance",
+          "RNMapboxMapsDownloadToken": "sk.eyJ1IjoiZHBvbGxhazIwMjAiLCJhIjoiY2x3ZDBvYnJkMThzbDJqcWt0bXZwY255NCJ9.fA4-7ZKS_OPm9xNOoMkKyA"
+        }
+      ],
+      [
+        "@react-native-voice/voice",
+        {
+          "microphonePermission": "Allow access to the microphone to use the speech-to-text feature",
+          "speechRecognitionPermission": "Allow access to securely recognize user speech to transcribe speech into text"
+        }
+      ]
+    ],
+    "updates": {
+      "url": "https://u.expo.dev/58251f57-dd2e-40bc-9c2c-25310000b25c"
+    }
+  }
+}

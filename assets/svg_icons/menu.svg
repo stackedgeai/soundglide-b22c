@@ -1,0 +1,16 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Menu" clip-path="url(#clip0_535_22202)">
+<rect id="Rectangle 40169" width="28" height="28" rx="5" fill="white"/>
+<g id="Document">
+<path id="Stroke 1" d="M18.798 19.5647H9.2666" stroke="#A1D1CE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Stroke 2" d="M18.798 14.107H9.2666" stroke="#A1D1CE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Stroke 3" d="M12.9045 8.66195H9.26758" stroke="#A1D1CE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Stroke 4" fill-rule="evenodd" clip-rule="evenodd" d="M18.5911 2C18.5911 2 9.37774 2.00521 9.36334 2.00521C6.051 2.02738 4 4.39479 4 8.00587V19.9941C4 23.6235 6.06661 26 9.40774 26C9.40774 26 18.6199 25.9961 18.6355 25.9961C21.9478 25.9739 24 23.6052 24 19.9941V8.00587C24 4.37653 21.9322 2 18.5911 2Z" stroke="#00AA9F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_535_22202">
+<rect width="28" height="28" fill="white"/>
+</clipPath>
+</defs>
+</svg>

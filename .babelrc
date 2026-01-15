@@ -1,0 +1,14 @@
+{
+  "plugins": [
+    ["module-resolver", {
+      "alias": {
+        "api": "./src/api",
+        "assets": "./assets",
+        "utils": "./src/utils",
+        "screens": "./src/screens",
+        "contexts": "./src/contexts",
+        "components": "./src/components"
+      }
+    }]
+  ]
+}
